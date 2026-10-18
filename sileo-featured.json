@@ -4,33 +4,33 @@
   "itemCornerRadius": 10,
   "banners": [
     {
-      "url": "https://link233on.github.io/assets/banner1.png",
+      "url": "/assets/banner1.png",
       "title": "",
-      "action": "https://link233on.github.io/",
+      "action": "https://0x340c.github.io/",
       "hideShadow": false
     },
     {
-      "url": "https://link233on.github.io/assets/banner2.png",
+      "url": "/assets/banner2.png",
       "title": "",
-      "action": "https://link233on.github.io/",
+      "action": "https://0x340c.github.io/",
       "hideShadow": false
     },
     {
-      "url": "https://link233on.github.io/assets/banner3.png",
+      "url": "/assets/banner3.png",
       "title": "",
-      "action": "https://link233on.github.io/",
+      "action": "https://0x340c.github.io/",
       "hideShadow": false
     },
     {
-      "url": "https://link233on.github.io/assets/banner4.png",
+      "url": "/assets/banner4.png",
       "title": "",
-      "action": "https://link233on.github.io/",
+      "action": "https://0x340c.github.io/",
       "hideShadow": false
     },
     {
-      "url": "https://link233on.github.io/assets/banner5.png",
+      "url": "/assets/banner5.png",
       "title": "",
-      "action": "https://link233on.github.io/",
+      "action": "https://0x340c.github.io/",
       "hideShadow": false
     }
   ]
