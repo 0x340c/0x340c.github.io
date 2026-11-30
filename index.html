@@ -1,291 +1,373 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Projects and package information from 0x340c."
-    />
-    <meta name="theme-color" content="#090d18" />
-    <title>0x340c</title>
-    <link rel="stylesheet" href="homepage.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <liquid-glass
-        class="topbar"
-        responsive="true"
-        vw-width="92"
-        vh-height="8"
-        data-desktop-width="92"
-        data-mobile-width="92"
-        data-desktop-height="8"
-        data-mobile-height="8"
-        radius-percent="18"
-        bezel-width-percent="10"
-        specular-opacity="0.35"
-        flex-center="false"
-      >
-        <div class="topbar-content">
-          <a class="wordmark" href="#home" data-panel-link="home">0x340c</a>
-          <nav class="desktop-nav" aria-label="Main navigation">
-            <liquid-btn
-              class="nav-button"
-              data-panel="home"
-              role="button"
-              tabindex="0"
-              aria-controls="panel-home"
-              aria-label="Home"
-              force-fallback="true"
-              responsive="true"
-              vw-width="9"
-              vh-height="5"
-              font-size-percent="55"
-              >Home</liquid-btn
-            >
-            <liquid-btn
-              class="nav-button"
-              data-panel="about"
-              role="button"
-              tabindex="0"
-              aria-controls="panel-about"
-              aria-label="About"
-              force-fallback="true"
-              responsive="true"
-              vw-width="9"
-              vh-height="5"
-              font-size-percent="55"
-              >About</liquid-btn
-            >
-            <liquid-btn
-              class="nav-button"
-              data-panel="projects"
-              role="button"
-              tabindex="0"
-              aria-controls="panel-projects"
-              aria-label="Projects"
-              force-fallback="true"
-              responsive="true"
-              vw-width="10"
-              vh-height="5"
-              font-size-percent="55"
-              >Projects</liquid-btn
-            >
-          </nav>
-          <button
-            class="menu-toggle"
-            id="menu-toggle"
-            type="button"
-            aria-label="Open navigation"
-            aria-expanded="false"
-            aria-controls="mobile-nav"
-          >
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-            <span aria-hidden="true"></span>
-          </button>
-        </div>
-      </liquid-glass>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-        <liquid-glass
-          responsive="true"
-          vw-width="88"
-          vh-height="22"
-          data-desktop-width="88"
-          data-mobile-width="88"
-          data-desktop-height="22"
-          data-mobile-height="22"
-          radius-percent="12"
-          bezel-width-percent="8"
-          specular-opacity="0.35"
-          flex-center="false"
-        >
-          <div class="mobile-nav-content">
-            <button type="button" class="mobile-nav-button" data-panel="home">
-              Home
-            </button>
-            <button type="button" class="mobile-nav-button" data-panel="about">
-              About
-            </button>
-            <button
-              type="button"
-              class="mobile-nav-button"
-              data-panel="projects"
-            >
-              Projects
-            </button>
-          </div>
-        </liquid-glass>
-      </nav>
-    </header>
-
-    <main class="page-layout">
-      <liquid-glass
-        id="main-card"
-        class="main-card"
-        responsive="true"
-        vw-width="58"
-        vh-height="72"
-        data-desktop-width="58"
-        data-mobile-width="90"
-        data-desktop-height="72"
-        data-mobile-height="64"
-        radius-percent="6"
-        refraction-scale="3"
-        blur="15"
-        bezel-width-percent="6"
-        specular-opacity="0.5"
-        flex-center="false"
-      >
-        <div class="panel-wrapper">
-          <section
-            class="panel active"
-            id="panel-home"
-            data-panel-content="home"
-            aria-labelledby="home-title"
-          >
-            <p class="eyebrow">PROJECTS · PACKAGES · NOTES</p>
-            <h1 id="home-title">Hello, I'm <span>0x340c</span></h1>
-            <p class="lead">
-              A home for projects and package information maintained under
-              0x340c.
-            </p>
-            <p class="body-copy">
-              Explore the software repository or learn more about what this
-              site contains.
-            </p>
-            <button class="text-link" type="button" data-panel="projects">
-              Explore projects <span aria-hidden="true">→</span>
-            </button>
-          </section>
-
-          <section
-            class="panel"
-            id="panel-about"
-            data-panel-content="about"
-            aria-labelledby="about-title"
-            hidden
-          >
-            <p class="eyebrow">ABOUT THIS SITE</p>
-            <h1 id="about-title">A little about <span>0x340c</span></h1>
-            <p class="lead">
-              This GitHub Pages site hosts an APT package feed and project
-              information.
-            </p>
-            <ul class="fact-list">
-              <li>Package metadata is available in the <code>Packages</code> index.</li>
-              <li>Package files are published from the <code>debs/</code> directory.</li>
-              <li>
-                The website and package feed share this repository but serve
-                separate purposes.
-              </li>
-            </ul>
-          </section>
-
-          <section
-            class="panel"
-            id="panel-projects"
-            data-panel-content="projects"
-            aria-labelledby="projects-title"
-            hidden
-          >
-            <p class="eyebrow">WHAT'S HERE</p>
-            <h1 id="projects-title">Projects</h1>
-            <article class="project-card">
-              <div class="project-mark" aria-hidden="true">APT</div>
-              <div>
-                <h2>0x340c package repository</h2>
-                <p>
-                  Browse the package index hosted alongside this homepage.
-                  The feed remains available at the site root.
-                </p>
-                <a class="text-link" href="/Packages">Browse package index →</a>
-              </div>
-            </article>
-            <article class="project-card">
-              <div class="project-mark project-mark-github" aria-hidden="true">
-                &lt;/&gt;
-              </div>
-              <div>
-                <h2>Repository source</h2>
-                <p>View the website and package-feed files on GitHub.</p>
-                <a
-                  class="text-link"
-                  href="https://github.com/0x340c/0x340c.github.io"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Open on GitHub →</a
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="/favicon/site.webmanifest" />
+        <title>0x340c</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script
+            src="https://kit.fontawesome.com/6c5929dddf.js"
+            crossorigin="anonymous"
+        ></script>
+    </head>
+    <body>
+        <header>
+            <div class="topbar">
+                <liquid-glass
+                    responsive="true"
+                    vh-height="8.368"
+                    vw-width="98.95"
+                    bezel-width-percent="25"
+                    specular-opacity="0.3"
+                    flex-center="false"
+                    ><div class="header-content">
+                        <h1>0x340c</h1>
+                        <div class="header-buttons">
+                            <liquid-btn
+                                data-panel="about"
+                                force-fallback="true"
+                                font-size-percent="57.6"
+                                responsive="true"
+                                vh-height="5.23"
+                                vw-width="7.845"
+                                >About</liquid-btn
+                            >
+                            <liquid-btn
+                                data-panel="repo"
+                                force-fallback="true"
+                                font-size-percent="57.6"
+                                responsive="true"
+                                vh-height="5.23"
+                                vw-width="7.845"
+                                >Repo</liquid-btn
+                            >
+                            <liquid-btn
+                                id="current"
+                                data-panel="home"
+                                force-fallback="true"
+                                font-size-percent="57.6"
+                                responsive="true"
+                                vh-height="5.23"
+                                vw-width="7.845"
+                                >Home</liquid-btn
+                            >
+                        </div>
+                    </div></liquid-glass
                 >
-              </div>
-            </article>
-          </section>
-        </div>
-      </liquid-glass>
+                <button
+                    id="hamburger"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                >
+                    <i class="fa-solid fa-bars" id="hamburger-icon"></i>
+                </button>
+            </div>
+            <div id="mobile-menu" aria-hidden="true">
+                <liquid-glass
+                    id="mobile-menu-card"
+                    responsive="true"
+                    vw-width="92"
+                    vh-height="22"
+                    radius-percent="16"
+                    specular-opacity="0.4"
+                    flex-center="false"
+                    bezel-width-percent="16"
+                >
+                    <div class="mobile-menu-inner">
+                        <button class="mobile-nav-btn" data-panel="home">
+                            Home
+                        </button>
+                        <div class="mobile-menu-sep"></div>
+                        <button class="mobile-nav-btn" data-panel="about">
+                            About
+                        </button>
+                        <div class="mobile-menu-sep"></div>
+                        <button class="mobile-nav-btn" data-panel="repo">
+                            Repo
+                        </button>
+                    </div>
+                </liquid-glass>
+            </div>
+        </header>
 
-      <aside class="side-cards" aria-label="Quick information">
-        <liquid-glass
-          responsive="true"
-          vw-width="27"
-          vh-height="32"
-          data-desktop-width="27"
-          data-mobile-width="90"
-          data-desktop-height="32"
-          data-mobile-height="25"
-          radius-percent="10"
-          refraction-scale="3"
-          blur="15"
-          bezel-width-percent="10"
-          specular-opacity="0.5"
-          flex-center="false"
-        >
-          <div class="side-card-content">
-            <p class="eyebrow">PACKAGE FEED</p>
-            <h2>Available here</h2>
-            <p>
-              Package metadata and files continue to be served from this site.
-            </p>
-            <a class="text-link" href="/Packages">View package index →</a>
-          </div>
-        </liquid-glass>
-        <liquid-glass
-          responsive="true"
-          vw-width="27"
-          vh-height="32"
-          data-desktop-width="27"
-          data-mobile-width="90"
-          data-desktop-height="32"
-          data-mobile-height="25"
-          radius-percent="10"
-          refraction-scale="3"
-          blur="15"
-          bezel-width-percent="10"
-          specular-opacity="0.5"
-          flex-center="false"
-        >
-          <div class="side-card-content">
-            <p class="eyebrow">ELSEWHERE</p>
-            <h2>Find the source</h2>
-            <p>Follow the repository for source files and package updates.</p>
-            <a
-              class="text-link"
-              href="https://github.com/0x340c"
-              target="_blank"
-              rel="noopener noreferrer"
-              >GitHub · 0x340c →</a
-            >
-          </div>
-        </liquid-glass>
-      </aside>
-    </main>
+        <main>
+            <div class="bento-container" id="bento">
+                <liquid-glass
+                    id="main-card"
+                    flex-center="false"
+                    specular-opacity="0.5"
+                    responsive="true"
+                    font-size-percent="2.666666666666667"
+                    vw-width="44.45606694560669"
+                    vh-height="62.76150627615063"
+                    radius-percent="5"
+                    refraction-scale="3"
+                    blur="15"
+                    bezel-width-percent="5"
+                >
+                    <div class="panel-wrapper">
+                        <!-- home panel -->
+                        <div
+                            class="content hero-content panel active"
+                            id="panel-home"
+                        >
+                            <div class="hero-body">
+                                <b>Hey,</b>
+                                <h1 class="brand-title">
+                                    I'm
+                                    <span style="color: #00ff80">0x340c</span>
+                                </h1>
+                                <h3 class="brand-sub">
+                                    - 0x340c
+                                </h3>
+                                <div class="space-maker"></div>
+                                <h2>What I do</h2>
+                                <br />
+                                <ul class="what-i-do">
+                                    <li>
+                                        develop things, most of the time for
+                                        personal use
+                                    </li>
+                                    <li>
+                                        stuff like iOS jailbreaking, reverse
+                                        engineering, etc
+                                    </li>
+                                    <li>live a life</li>
+                                </ul>
+                            </div>
 
-    <footer class="site-footer">
-      <span>© 0x340c</span>
-      <span>Projects and packages</span>
-    </footer>
+                            <div class="hero-footer">
+                                <div class="line-container">
+                                    <div class="line"></div>
+                                </div>
+                                <p class="footer-msg">
+                                    <strong
+                                        >Use the buttons on the top bar to learn
+                                        more!</strong
+                                    >
+                                </p>
+                            </div>
+                        </div>
 
-    <script type="module" src="js/liquid-web/lg-component.js"></script>
-    <script type="module" src="js/liquid-web/lg-button-component.js"></script>
-    <script src="homepage.js" defer></script>
-  </body>
+                        <!-- about panel -->
+                        <div
+                            class="content hero-content panel"
+                            id="panel-about"
+                        >
+                            <div class="hero-body">
+                                <div class="tc-sep">
+                                    <div class="line-sep-container">
+                                        <div class="line-sep"></div>
+                                    </div>
+                                    <i
+                                        style="font-size: 2.1em"
+                                        class="fa-solid fa-circle-info"
+                                    ></i>
+                                </div>
+                                <h1 class="brand-title">About me</h1>
+                                <h3 class="brand-sub">
+                                    - some more info about myself
+                                </h3>
+                                <br />
+                                <h2 style="color: #00ff80">Greetings,</h2>
+                                <br />
+                                <p
+                                    style="
+                                        font-size: 1.674vh;
+                                        line-height: 1.3em;
+                                    "
+                                >
+                                    I'm <strong style="color: #00ff80">0x340c</strong
+                                    >. This is my personal profile and iOS
+                                    package repository.
+                                </p>
+                                <br />
+                                <h2 style="color: #00ff80">
+                                    More things to say,
+                                </h2>
+                                <br />
+                                <ul class="about-list">
+                                    <li>
+                                        I usually code for helping myself and
+                                        rarely make stuff for the public.
+                                    </li>
+                                    <li>
+                                        Working on personal projects and tweaks.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- repo panel -->
+                        <div class="content hero-content panel" id="panel-repo">
+                            <div class="hero-body">
+                                <div class="tc-sep">
+                                    <div class="line-sep-container">
+                                        <div class="line-sep"></div>
+                                    </div>
+                                    <i
+                                        style="font-size: 2.1em"
+                                        class="fa-solid fa-box-open"
+                                    ></i>
+                                </div>
+                                <h1 class="brand-title">iOS repo</h1>
+                                <br />
+                                <h2 style="color: #00ff80">
+                                    the hell is this?
+                                </h2>
+                                <br />
+                                <p style="font-size: 1.674vh">
+                                    If you don't understand, that's fine. This
+                                    is my iOS jailbreak repository, add this
+                                    repo to your package manager to see my
+                                    useless tweaks.
+                                </p>
+                                <div class="line-container">
+                                    <div class="line"></div>
+                                </div>
+                                <div class="add-to-pm">
+                                    <liquid-btn
+                                        onclick="
+                                            window.location.href =
+                                                'sileo://source/https://0x340c.github.io/repo'
+                                        "
+                                        force-fallback="true"
+                                        responsive="true"
+                                        vw-width="39.22594142259414"
+                                        vh-height="6.276150627615063"
+                                        font-size-percent="48"
+                                    >
+                                        <span class="btn-content-wrapper">
+                                            <img
+                                                class="pm-logo"
+                                                src="/repo/sileo.png"
+                                            />
+                                            Add to&thinsp;<b
+                                                style="color: #20c6be"
+                                                >Sileo</b
+                                            >
+                                        </span>
+                                    </liquid-btn>
+                                    <liquid-btn
+                                        onclick="
+                                            window.location.href =
+                                                'zbra://sources/add/https://0x340c.github.io/repo'
+                                        "
+                                        force-fallback="true"
+                                        responsive="true"
+                                        vw-width="39.22594142259414"
+                                        vh-height="6.276150627615063"
+                                        font-size-percent="48"
+                                    >
+                                        <span class="btn-content-wrapper">
+                                            <img
+                                                class="pm-logo"
+                                                src="/repo/zebra.png"
+                                            />
+                                            Add to&thinsp;<b
+                                                style="color: #e0e7ec"
+                                                >Zebra</b
+                                            >
+                                        </span>
+                                    </liquid-btn>
+                                    <liquid-btn
+                                        onclick="
+                                            window.location.href =
+                                                'apt-repo://https//0x340c.github.io/repo'
+                                        "
+                                        force-fallback="true"
+                                        responsive="true"
+                                        vw-width="39.22594142259414"
+                                        vh-height="6.276150627615063"
+                                        font-size-percent="48"
+                                    >
+                                        <span class="btn-content-wrapper">
+                                            <img
+                                                class="pm-logo"
+                                                src="/repo/saily.png"
+                                            />
+                                            Add to&thinsp;<b
+                                                style="color: #4998ed"
+                                                >Saily</b
+                                            >
+                                        </span>
+                                    </liquid-btn>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </liquid-glass>
+
+                <div class="bento-right" id="bento-right">
+                    <liquid-glass
+                        flex-center="false"
+                        specular-opacity="0.5"
+                        responsive="true"
+                        vw-width="23.53556485355649"
+                        vh-height="29.81171548117155"
+                        radius-percent="10.52631578947368"
+                        refraction-scale="3"
+                        blur="15"
+                        bezel-width-percent="10.52631578947368"
+                    >
+                        <div class="content side-content">
+                            <h3 class="side-title">
+                                🛠️&ensp;Projects in development
+                            </h3>
+                            <ul class="side-list">
+                                <li>
+                                    <b>Actively worked on:</b>
+                                    <a
+                                        href="https://github.com/0x340c/0x340c.github.io"
+                                        target="_blank"
+                                        >0x340c.github.io</a
+                                    >
+                                </li>
+                                <li>
+                                    <b>Other:</b> nothing big (just personal
+                                    stuff)
+                                </li>
+                            </ul>
+                        </div>
+                    </liquid-glass>
+
+                    <liquid-glass
+                        flex-center="false"
+                        specular-opacity="0.5"
+                        responsive="true"
+                        vw-width="23.53556485355649"
+                        vh-height="29.81171548117155"
+                        radius-percent="10.52631578947368"
+                        refraction-scale="3"
+                        blur="15"
+                        bezel-width-percent="10.52631578947368"
+                    >
+                        <div class="content side-content">
+                            <h3 class="side-title">🌐&ensp;Socials</h3>
+                            <div class="side-text">
+                                You can also find me on:
+                                <br />
+                                <a
+                                    href="https://github.com/0x340c"
+                                    target="_blank"
+                                    ><i class="fa-brands fa-github"></i>
+                                    GitHub</a
+                                ><br />
+                            </div>
+                        </div>
+                    </liquid-glass>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>© 0x340c 2026</p>
+        </footer>
+        <script type="module" src="lg-component.js"></script>
+        <script type="module" src="lg-button-component.js"></script>
+        <script src="scripts.js"></script>
+    </body>
 </html>
