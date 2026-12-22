@@ -193,30 +193,6 @@ main {
     width: 95%;
     border-radius: 100vh;
 }
-.what-i-do {
-    list-style: none;
-    padding: 0;
-}
-.what-i-do li {
-    position: relative;
-    padding-left: 1.5em;
-    margin-bottom: 1em;
-}
-.what-i-do li:nth-child(1)::before {
-    content: "💻";
-    position: absolute;
-    left: 0;
-}
-.what-i-do li:nth-child(2)::before {
-    content: "🛠️";
-    position: absolute;
-    left: 0;
-}
-.what-i-do li:nth-child(3)::before {
-    content: "🌱";
-    position: absolute;
-    left: 0;
-}
 a {
     color: #00ff80;
     text-decoration: none;
